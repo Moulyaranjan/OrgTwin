@@ -1,0 +1,39 @@
+project_id,skill,min_level,hours
+P01,Python,3,57
+P01,React,3,26
+P01,API Design,3,44
+P02,Machine Learning,3,21
+P02,ETL,3,25
+P02,Statistics,3,46
+P03,Risk Audit,3,47
+P03,Cloud,3,26
+P03,Network Security,3,49
+P04,Monitoring,3,42
+P04,Linux,3,17
+P04,Cloud,3,59
+P05,Roadmapping,3,54
+P05,Communication,3,42
+P05,UX Research,3,27
+P06,React,3,15
+P06,Java,3,32
+P06,Python,3,16
+P07,SQL,3,52
+P07,Python,3,29
+P07,ETL,3,39
+P08,Incident Response,3,34
+P08,Network Security,3,55
+P08,Cloud,3,24
+P09,Cloud,3,32
+P09,Linux,3,58
+P09,Monitoring,3,44
+P10,SQL,3,29
+P10,Roadmapping,3,33
+P10,UX Research,3,16
+P11,Testing,3,45
+P11,API Design,3,43
+P11,Python,3,24
+P12,Statistics,3,30
+P12,SQL,3,38
+P12,ETL,3,29
+P03,Penetration Testing,3,12
+P02,MLOps,3,16

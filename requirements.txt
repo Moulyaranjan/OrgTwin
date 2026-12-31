@@ -1,0 +1,10 @@
+streamlit==1.69.0
+pandas
+numpy
+plotly==7.3.0
+networkx
+scipy
+sqlalchemy
+pytest
+reportlab
+# No new packages for V7: the LLM client uses the standard library.

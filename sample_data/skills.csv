@@ -1,0 +1,364 @@
+emp_id,skill,level
+E001,Java,1
+E001,API Design,3
+E001,Testing,5
+E001,Python,1
+E002,Machine Learning,3
+E002,SQL,3
+E002,Python,3
+E003,Risk Audit,5
+E003,Cloud,4
+E003,Cryptography,1
+E003,Incident Response,1
+E004,Networking,3
+E004,Linux,2
+E004,Monitoring,3
+E005,Communication,2
+E005,SQL,4
+E006,Python,1
+E006,React,3
+E006,Java,5
+E007,SQL,4
+E007,Statistics,5
+E007,Machine Learning,4
+E008,Risk Audit,2
+E008,Cloud,5
+E008,Incident Response,3
+E009,Docker,5
+E009,Networking,1
+E009,Monitoring,3
+E010,Communication,1
+E010,Figma,2
+E010,SQL,3
+E010,UX Research,5
+E011,Java,5
+E011,API Design,5
+E012,ETL,5
+E012,Machine Learning,4
+E012,SQL,3
+E012,Python,3
+E013,Risk Audit,3
+E013,Network Security,4
+E013,Cloud,3
+E014,Linux,5
+E014,Monitoring,1
+E014,Docker,4
+E014,Cloud,4
+E015,Roadmapping,5
+E015,UX Research,3
+E015,Figma,3
+E015,Communication,4
+E016,Java,4
+E016,Python,4
+E017,Python,5
+E017,ETL,3
+E017,Machine Learning,1
+E017,SQL,4
+E018,Cloud,2
+E018,Network Security,2
+E019,Docker,2
+E019,Cloud,3
+E020,Roadmapping,3
+E020,Communication,5
+E020,SQL,3
+E021,Java,3
+E021,Python,3
+E021,Testing,5
+E022,Machine Learning,2
+E022,SQL,4
+E022,Statistics,2
+E022,ETL,4
+E023,Cryptography,3
+E023,Cloud,1
+E024,Linux,5
+E024,Networking,4
+E024,Docker,3
+E025,Communication,4
+E025,Roadmapping,4
+E025,UX Research,5
+E026,React,5
+E026,API Design,5
+E027,Machine Learning,2
+E027,SQL,2
+E028,Cloud,3
+E028,Network Security,1
+E029,Cloud,4
+E029,Linux,5
+E029,Networking,3
+E030,Figma,5
+E030,UX Research,5
+E030,Roadmapping,1
+E030,SQL,1
+E031,Testing,4
+E031,Java,2
+E032,SQL,4
+E032,ETL,5
+E033,Risk Audit,4
+E033,Cryptography,1
+E033,Network Security,4
+E034,Networking,1
+E034,Cloud,2
+E034,Docker,1
+E034,Linux,3
+E035,Communication,5
+E035,Figma,3
+E035,Roadmapping,5
+E036,Testing,2
+E036,Python,2
+E036,React,4
+E036,API Design,3
+E037,Statistics,1
+E037,Machine Learning,2
+E038,Network Security,5
+E038,Cloud,1
+E039,Linux,2
+E039,Networking,5
+E040,Roadmapping,2
+E040,UX Research,4
+E040,Figma,3
+E040,SQL,1
+E041,React,3
+E041,API Design,5
+E041,Java,4
+E041,Testing,5
+E042,Machine Learning,3
+E042,Statistics,1
+E043,Network Security,5
+E043,Risk Audit,1
+E043,Cloud,4
+E043,Incident Response,4
+E044,Linux,1
+E044,Networking,2
+E044,Docker,2
+E044,Monitoring,3
+E045,Roadmapping,2
+E045,Figma,1
+E045,Communication,5
+E045,UX Research,2
+E046,Testing,1
+E046,API Design,1
+E047,Machine Learning,1
+E047,SQL,1
+E047,ETL,1
+E047,Python,3
+E048,Cloud,1
+E048,Incident Response,1
+E048,Cryptography,2
+E048,Network Security,3
+E049,Monitoring,3
+E049,Docker,4
+E050,SQL,1
+E050,Communication,2
+E051,Testing,1
+E051,React,1
+E052,Statistics,4
+E052,ETL,2
+E052,SQL,5
+E052,Machine Learning,3
+E053,Cryptography,1
+E053,Risk Audit,2
+E053,Network Security,1
+E054,Monitoring,3
+E054,Linux,3
+E054,Cloud,3
+E054,Networking,3
+E055,UX Research,5
+E055,Figma,3
+E055,Communication,5
+E056,Java,5
+E056,React,4
+E056,Testing,2
+E056,API Design,2
+E057,Statistics,5
+E057,Machine Learning,3
+E057,SQL,1
+E057,ETL,2
+E058,Cryptography,3
+E058,Cloud,5
+E058,Incident Response,3
+E059,Networking,1
+E059,Docker,4
+E060,Figma,4
+E060,SQL,1
+E060,UX Research,1
+E061,React,3
+E061,Testing,1
+E062,ETL,4
+E062,Machine Learning,1
+E062,SQL,5
+E062,Statistics,3
+E063,Cryptography,1
+E063,Incident Response,2
+E063,Risk Audit,5
+E064,Cloud,5
+E064,Linux,1
+E064,Monitoring,3
+E065,Communication,2
+E065,SQL,1
+E065,Roadmapping,4
+E065,Figma,5
+E066,Python,2
+E066,Java,5
+E066,Testing,1
+E066,API Design,4
+E067,Statistics,3
+E067,Python,5
+E067,ETL,4
+E067,Machine Learning,4
+E068,Incident Response,4
+E068,Network Security,2
+E069,Networking,5
+E069,Monitoring,2
+E069,Docker,5
+E069,Cloud,5
+E070,Figma,1
+E070,SQL,1
+E071,Python,3
+E071,API Design,2
+E072,Python,2
+E072,Statistics,2
+E072,ETL,3
+E072,Machine Learning,2
+E073,Cryptography,1
+E073,Network Security,1
+E073,Cloud,4
+E073,Risk Audit,3
+E074,Networking,2
+E074,Linux,3
+E075,Figma,2
+E075,Communication,2
+E075,UX Research,2
+E076,React,1
+E076,API Design,1
+E076,Java,2
+E077,SQL,4
+E077,ETL,2
+E077,Machine Learning,4
+E078,Risk Audit,1
+E078,Network Security,2
+E079,Cloud,2
+E079,Networking,1
+E079,Monitoring,1
+E079,Docker,1
+E080,Figma,2
+E080,SQL,4
+E080,UX Research,4
+E081,React,1
+E081,Java,4
+E081,API Design,5
+E082,SQL,2
+E082,ETL,1
+E082,Statistics,5
+E082,Python,1
+E083,Network Security,4
+E083,Cloud,5
+E084,Docker,5
+E084,Linux,5
+E084,Monitoring,4
+E085,Figma,3
+E085,Roadmapping,4
+E085,SQL,5
+E086,Python,2
+E086,React,5
+E086,Java,3
+E087,Statistics,5
+E087,Machine Learning,1
+E088,Cryptography,4
+E088,Risk Audit,2
+E088,Network Security,2
+E088,Cloud,2
+E089,Cloud,5
+E089,Docker,3
+E090,SQL,1
+E090,Figma,2
+E090,UX Research,4
+E091,Java,5
+E091,Testing,2
+E091,React,4
+E092,Python,1
+E092,Machine Learning,4
+E093,Cryptography,2
+E093,Risk Audit,5
+E094,Linux,2
+E094,Monitoring,2
+E095,Figma,1
+E095,Roadmapping,4
+E096,API Design,1
+E096,React,3
+E096,Testing,3
+E097,Statistics,5
+E097,Python,3
+E097,Machine Learning,3
+E097,ETL,5
+E098,Network Security,4
+E098,Incident Response,4
+E099,Docker,5
+E099,Monitoring,2
+E099,Linux,3
+E100,UX Research,2
+E100,SQL,5
+E101,Java,3
+E101,React,1
+E101,Testing,5
+E102,Machine Learning,1
+E102,Statistics,3
+E103,Cryptography,4
+E103,Incident Response,2
+E103,Cloud,4
+E103,Risk Audit,3
+E104,Linux,1
+E104,Monitoring,2
+E104,Networking,2
+E105,UX Research,3
+E105,SQL,3
+E105,Figma,5
+E105,Roadmapping,5
+E106,API Design,5
+E106,Java,2
+E106,Testing,3
+E106,React,5
+E107,Python,4
+E107,ETL,2
+E108,Cryptography,3
+E108,Risk Audit,1
+E108,Incident Response,3
+E109,Networking,3
+E109,Monitoring,3
+E109,Cloud,4
+E109,Linux,2
+E110,Figma,3
+E110,Communication,3
+E111,API Design,3
+E111,Java,2
+E111,React,3
+E112,Machine Learning,5
+E112,Python,1
+E112,ETL,2
+E112,SQL,5
+E113,Cryptography,1
+E113,Network Security,5
+E114,Docker,3
+E114,Linux,3
+E114,Monitoring,5
+E115,SQL,2
+E115,Roadmapping,3
+E115,Communication,4
+E115,Figma,4
+E116,Python,2
+E116,API Design,3
+E116,Testing,5
+E116,Java,4
+E117,Machine Learning,2
+E117,Python,2
+E118,Cloud,3
+E118,Cryptography,3
+E119,Docker,3
+E119,Cloud,4
+E119,Linux,4
+E120,SQL,2
+E120,Roadmapping,2
+E120,UX Research,3
+E120,Communication,4
+E003,Penetration Testing,5
+E002,MLOps,4
+E007,MLOps,2
